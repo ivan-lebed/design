@@ -93,7 +93,6 @@ LOCAL = {
     'r600': _a('fonts', 'raleway-latin-600-normal.woff2'),
     'r800': _a('fonts', 'raleway-latin-800-normal.woff2'),
     'r900': _a('fonts', 'raleway-latin-900-normal.woff2'),
-    'mono': _a('fonts', 'dm-mono-latin-500-normal.woff2'),
     'inter600': _a('fonts', 'inter-latin-600-normal.woff2'),
     'roboto500': _a('fonts', 'roboto-latin-500-normal.woff2'),
 }
@@ -544,7 +543,7 @@ def drag_photo(c, t, theme, lang, els, s, left, top, url):
 def font_faces(url):
     return ''.join(
         f'@font-face{{font-family:"{fam}";font-weight:{w};src:url("{url(k)}") format("woff2")}}\n'
-        for fam, w, k in [('Raleway', 600, 'r600'), ('Raleway', 800, 'r800'), ('Raleway', 900, 'r900'), ('DM Mono', 500, 'mono'),
+        for fam, w, k in [('Raleway', 600, 'r600'), ('Raleway', 800, 'r800'), ('Raleway', 900, 'r900'),
                           ('Inter', 600, 'inter600'), ('Roboto', 500, 'roboto500')])
 
 
